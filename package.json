@@ -14,7 +14,7 @@
   "author": "your_name <your_email@gmail.com>",
   "license": "ISC",
   "devDependencies": {
-    "@babel/core": "^7.10.3",
+    "@babel/core": "^8.1.9",
     "@babel/preset-env": "^7.10.3",
     "babel-loader": "^8.1.0",
     "codeceptjs": "^3.3.6",
